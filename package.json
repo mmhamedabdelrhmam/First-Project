@@ -4,7 +4,10 @@
   "description": "backend",
   "main": "app.js",
   "scripts": {
-  "start": "nodemon app"
+  "start": "node app.js"
+  },
+  "engines": {
+    "node": "20.x"
   },
   "author": "mhamed",
   "license": "ISC",
